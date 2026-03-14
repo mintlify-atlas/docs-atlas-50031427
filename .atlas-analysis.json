@@ -1,0 +1,110 @@
+{
+  "projectType": "saas",
+  "projectName": "Devampire",
+  "projectDescription": "A community-driven Q&A platform built for developers by developers, featuring questions, answers, voting, reputation system, and tags.",
+  "theme": "almond",
+  "primaryColor": "#7c7c7c",
+  "lightColor": "#080808",
+  "darkColor": "#c7c7c7",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/questions",
+              "features/answers",
+              "features/voting",
+              "features/reputation",
+              "features/tags",
+              "features/search"
+            ]
+          },
+          {
+            "group": "User Guide",
+            "pages": [
+              "guides/authentication",
+              "guides/asking-questions",
+              "guides/providing-answers",
+              "guides/profile-management"
+            ]
+          },
+          {
+            "group": "Community",
+            "pages": [
+              "community/moderation",
+              "community/best-practices",
+              "community/contributing"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Authentication",
+            "pages": [
+              "api/auth/login",
+              "api/auth/signup"
+            ]
+          },
+          {
+            "group": "Questions",
+            "pages": [
+              "api/questions/get-all",
+              "api/questions/post",
+              "api/questions/delete",
+              "api/questions/vote"
+            ]
+          },
+          {
+            "group": "Answers",
+            "pages": [
+              "api/answers/post",
+              "api/answers/delete"
+            ]
+          },
+          {
+            "group": "Users",
+            "pages": [
+              "api/users/get-all",
+              "api/users/update-profile"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Question and Answer System with Markdown support",
+    "Upvoting and Downvoting for community moderation",
+    "Reputation and Badges system",
+    "Powerful search and tag organization",
+    "User authentication and profile management",
+    "Dark/Light theme support",
+    "Responsive design for mobile and desktop"
+  ],
+  "publicApiSurface": [
+    "POST /user/login",
+    "POST /user/signup",
+    "POST /questions/Ask",
+    "GET /questions/get",
+    "DELETE /questions/delete/:id",
+    "PATCH /questions/vote/:id",
+    "PATCH /answer/post/:id",
+    "PATCH /answer/delete/:id",
+    "GET /user/getAllUsers",
+    "PATCH /user/update/:id"
+  ]
+}
